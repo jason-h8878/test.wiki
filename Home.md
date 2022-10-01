@@ -11,13 +11,13 @@ Welcome to the test wiki! Dec 1st, 2022 Edit by Jason
 # 從網站下載到本地端
 git clone https://github.com/test/XXX.git(code/https)
 ***
-# 上傳到網站
+# 從本地端上傳到網站遠端
 * git remote add origin https://github.com/test/XXX.git  (把xx.git網址加入設定為 origin 變數名 )
 * git remote (會列出所有已加入的 目前只加入 origin)
 
 當你將本機端的 Git 加入到遠端的 repository 像是 GitHub …等，
 若之後你又另外建立新的的 repository 或是要將它搬移至其他遠端數據庫
-例如 GitLab。此時要刪除原本的 remote origin 該怎麼做？
+# 例如 GitLab。此時要刪除原本的 remote origin 該怎麼做？
 
 解決方法
 1 . Change the URI (URL) for a remote Git repository
@@ -29,14 +29,14 @@ git remote set-url origin git://new.url.here
 第二個方法是使用指令刪除舊有的 remote
 To remove a remote:
 
-git remote remove origin
+### git remote remove origin
 
-
+# 從本地端推上網路遠端伺服器
 * git push -u origin master (-u 是把後面的字串設定為預設值 git push -u  遠端 (origin) 本地端(master)第一次使用 設定預設值
 * git push (前一步驟已透過 -u 設定= 預設origin master,所以後面可以省去) 第二次以後下載用
 
 ***
-
+# 多人協作再次確認自己是最新版本，從遠端再次下載(已存資料夾)更新
 git pull 指令就是由 git fetch (當push 後資料夾存在時pull更新資料用)將檔案從遠端抓取下來，並使用 git fetch 指令將最新進度加到當前的分支。
 
 因此我們可以記得：

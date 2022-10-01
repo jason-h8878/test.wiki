@@ -32,10 +32,18 @@ To remove a remote:
 git remote remove origin
 
 
-* git push -u origin master (-u 是把後面的字串設定為預設值 git push -u  遠端 (origin) 本地端(master)
-* git push (前一步驟已透過 -u 設定= 預設origin master,所以後面可以省去)
+* git push -u origin master (-u 是把後面的字串設定為預設值 git push -u  遠端 (origin) 本地端(master)第一次使用 設定預設值
+* git push (前一步驟已透過 -u 設定= 預設origin master,所以後面可以省去) 第二次以後下載用
 
 ***
+
+git pull 指令就是由 git fetch (當push 後資料夾存在時pull更新資料用)將檔案從遠端抓取下來，並使用 git fetch 指令將最新進度加到當前的分支。
+
+因此我們可以記得：
+
+👉 git pull = git fetch + git fetch 
+
+總結｜Pull 指令是去上限抓東西下來(Fetch)，並更新本機的進度（Merge）
 
 > Git 和 GitHub 是兩個有關聯但不同的東西，Git 是一種版本管理的工具, 如同svn, 微軟的team foundation server。
 > GitHub 則是一個網站提供免費的空間讓你擺放你程式的Source Code (原始碼)___

@@ -9,7 +9,7 @@ Welcome to the test wiki! Dec 1st, 2022 Edit by Jason
 
 ***
 # 從網站下載到本地端
-git clone
+git clone https://github.com/test/XXX.git(code/https)
 ***
 # 上傳到網站
 * git remote add origin https://github.com/test/XXX.git  (把xx.git網址加入設定為 origin 變數名 )

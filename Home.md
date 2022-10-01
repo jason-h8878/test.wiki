@@ -15,6 +15,23 @@ git clone
 * git remote add origin https://github.com/test/XXX.git  (把xx.git網址加入設定為 origin 變數名 )
 * git remote (會列出所有已加入的 目前只加入 origin)
 
+當你將本機端的 Git 加入到遠端的 repository 像是 GitHub …等，
+若之後你又另外建立新的的 repository 或是要將它搬移至其他遠端數據庫
+例如 GitLab。此時要刪除原本的 remote origin 該怎麼做？
+
+解決方法
+1 . Change the URI (URL) for a remote Git repository
+
+第一個方法直接用指令修改 remote 遠端數據庫的位置(URL)
+git remote set-url origin git://new.url.here
+
+2 . Delete remove origin
+第二個方法是使用指令刪除舊有的 remote
+To remove a remote:
+
+git remote remove origin
+
+
 * git push -u origin master (-u 是把後面的字串設定為預設值 git push -u  遠端 (origin) 本地端(master)
 * git push (前一步驟已透過 -u 設定= 預設origin master,所以後面可以省去)
 

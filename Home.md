@@ -1,4 +1,5 @@
-Welcome to the test wiki! Dec 1st, 2022 Edit by Jason
+Welcome to the test wiki!
+# 2022/10/1 by Jason
 * ls (列出目前目錄檔案清單)
 * git init
 * git status (觀看目前狀態)

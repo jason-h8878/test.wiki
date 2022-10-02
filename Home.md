@@ -124,7 +124,7 @@ pull 指令其實做的事情跟 fetch 是一樣的，差別只在於 fetch 只�
 ### git checkout [master] or [main] 
 兩個資料夾分別下載兩個支線branch  1.master 2. main checkout內容即時改變
 
-<img width="745" alt="image" src="https://user-images.githubusercontent.com/70691395/193439604-1aa72205-8d17-45e7-a4fa-bb532681a37d.png">
+<img width="1000" alt="github" src="https://user-images.githubusercontent.com/70691395/193440032-32278334-bd51-4d98-912a-f860514b04f8.png">
 
 
 所以我們就直接在bash底下操作了 https://progressbar.tw/posts/3

@@ -121,6 +121,12 @@ clone 指令會把線上的專案，「整個」複製一份到你的電腦裡�
 
 pull 指令其實做的事情跟 fetch 是一樣的，差別只在於 fetch 只有把檔案抓下來，但 pull 不只抓下來，還會順便進行合併。也就是說，本質上，git pull 其實就等於 git fetch 加上 merge 指令。
 
+### git checkout [master] or [main] 
+兩個資料夾分別下載兩個支線branch  1.master 2. main checkout內容即時改變
+
+<img width="745" alt="image" src="https://user-images.githubusercontent.com/70691395/193439604-1aa72205-8d17-45e7-a4fa-bb532681a37d.png">
+
+
 所以我們就直接在bash底下操作了 https://progressbar.tw/posts/3
 
 https://github.com/twtrubiks/Git-Tutorials

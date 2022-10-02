@@ -127,6 +127,9 @@ pull 指令其實做的事情跟 fetch 是一樣的，差別只在於 fetch 只�
 <img width="1000" alt="github" src="https://user-images.githubusercontent.com/70691395/193440032-32278334-bd51-4d98-912a-f860514b04f8.png">
 
 
+<img width="1000" alt="螢幕擷取畫面 2022-10-02 142628" src="https://user-images.githubusercontent.com/70691395/193441103-552d50d9-78a7-4968-997f-a6843846d1b6.png">
+
+
 所以我們就直接在bash底下操作了 https://progressbar.tw/posts/3
 
 https://github.com/twtrubiks/Git-Tutorials
